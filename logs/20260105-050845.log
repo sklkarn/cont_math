@@ -1,0 +1,161 @@
+INFO    : Building target web
+INFO    : XSL conversion of /home/sk/Desktop/math110/source/main.ptx by /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : successful application of /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : Generating any needed assets.
+INFO    : XSL conversion of /home/sk/Desktop/math110/source/main.ptx by /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : successful application of /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : XSL conversion of /home/sk/Desktop/math110/source/main.ptx by /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : successful application of /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : XSL conversion of /home/sk/Desktop/math110/source/main.ptx by /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : successful application of /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : XSL conversion of /home/sk/Desktop/math110/source/main.ptx by /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : successful application of /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : XSL conversion of /home/sk/Desktop/math110/source/main.ptx by /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : successful application of /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : XSL conversion of /home/sk/Desktop/math110/source/main.ptx by /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : successful application of /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : XSL conversion of /home/sk/Desktop/math110/source/main.ptx by /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : successful application of /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : XSL conversion of /home/sk/Desktop/math110/source/main.ptx by /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : successful application of /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : XSL conversion of /home/sk/Desktop/math110/source/main.ptx by /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : successful application of /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : XSL conversion of /home/sk/Desktop/math110/source/main.ptx by /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : successful application of /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : XSL conversion of /home/sk/Desktop/math110/source/main.ptx by /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : successful application of /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : XSL conversion of /home/sk/Desktop/math110/source/main.ptx by /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : successful application of /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : XSL conversion of /home/sk/Desktop/math110/source/main.ptx by /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : successful application of /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : XSL conversion of /home/sk/Desktop/math110/source/main.ptx by /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : successful application of /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : converting latex-image pictures from /home/sk/Desktop/math110/source/main.ptx to svg graphics for placement in /home/sk/Desktop/math110/generated-assets/latex-image
+INFO    : extracting latex-image pictures from /home/sk/Desktop/math110/source/main.ptx
+INFO    : string parameters passed to extraction stylesheet: {'cli.version': '2.20', 'publisher': '/home/sk/Desktop/math110/publication/publication.ptx'}
+INFO    : discovering source file's directory name: /home/sk/Desktop/math110/source
+INFO    : verifying and expanding input directory: /home/sk/Desktop/math110/source/../generated-assets
+INFO    : input directory expanded to absolute path: /home/sk/Desktop/math110/generated-assets
+INFO    : verifying and expanding input directory: /home/sk/Desktop/math110/source/../assets
+INFO    : input directory expanded to absolute path: /home/sk/Desktop/math110/assets
+INFO    : XSL conversion of /home/sk/Desktop/math110/source/main.ptx by /home/sk/.ptx/2.20.0/core/xsl/extract-latex-image.xsl
+INFO    : messages from the log for XSL processing:
+INFO    : * PTX:INFO:   checking ONLY the last TWO YEARS of element deprecations.
+Rerun with the string parameter "author.deprecations.all" set to "yes" to check your source against all deprecations.
+INFO    : successful application of /home/sk/.ptx/2.20.0/core/xsl/extract-latex-image.xsl
+INFO    : converting set_ven_AIB.tex to set_ven_AIB.pdf
+INFO    : cropping set_ven_AIB.pdf to cropped-set_ven_AIB.pdf
+INFO    : renaming cropped-set_ven_AIB.pdf to set_ven_AIB.pdf
+INFO    : converting set_ven_AIB.pdf to set_ven_AIB.svg
+INFO    : converting count3.tex to count3.pdf
+INFO    : cropping count3.pdf to cropped-count3.pdf
+INFO    : renaming cropped-count3.pdf to count3.pdf
+INFO    : converting count3.pdf to count3.svg
+INFO    : converting set_intrvlb.tex to set_intrvlb.pdf
+INFO    : cropping set_intrvlb.pdf to cropped-set_intrvlb.pdf
+INFO    : renaming cropped-set_intrvlb.pdf to set_intrvlb.pdf
+INFO    : converting set_intrvlb.pdf to set_intrvlb.svg
+INFO    : converting set_vennU.tex to set_vennU.pdf
+INFO    : cropping set_vennU.pdf to cropped-set_vennU.pdf
+INFO    : renaming cropped-set_vennU.pdf to set_vennU.pdf
+INFO    : converting set_vennU.pdf to set_vennU.svg
+INFO    : converting subsec-qrt_dev-2-1.tex to subsec-qrt_dev-2-1.pdf
+INFO    : cropping subsec-qrt_dev-2-1.pdf to cropped-subsec-qrt_dev-2-1.pdf
+INFO    : renaming cropped-subsec-qrt_dev-2-1.pdf to subsec-qrt_dev-2-1.pdf
+INFO    : converting subsec-qrt_dev-2-1.pdf to subsec-qrt_dev-2-1.svg
+INFO    : converting count1.tex to count1.pdf
+INFO    : cropping count1.pdf to cropped-count1.pdf
+INFO    : renaming cropped-count1.pdf to count1.pdf
+INFO    : converting count1.pdf to count1.svg
+INFO    : converting sec-perm_example-19-2-1-2-2.tex to sec-perm_example-19-2-1-2-2.pdf
+INFO    : cropping sec-perm_example-19-2-1-2-2.pdf to cropped-sec-perm_example-19-2-1-2-2.pdf
+INFO    : renaming cropped-sec-perm_example-19-2-1-2-2.pdf to sec-perm_example-19-2-1-2-2.pdf
+INFO    : converting sec-perm_example-19-2-1-2-2.pdf to sec-perm_example-19-2-1-2-2.svg
+INFO    : converting subsec-pop_samp-4.tex to subsec-pop_samp-4.pdf
+INFO    : cropping subsec-pop_samp-4.pdf to cropped-subsec-pop_samp-4.pdf
+INFO    : renaming cropped-subsec-pop_samp-4.pdf to subsec-pop_samp-4.pdf
+INFO    : converting subsec-pop_samp-4.pdf to subsec-pop_samp-4.svg
+INFO    : converting set_intrvlc.tex to set_intrvlc.pdf
+INFO    : cropping set_intrvlc.pdf to cropped-set_intrvlc.pdf
+INFO    : renaming cropped-set_intrvlc.pdf to set_intrvlc.pdf
+INFO    : converting set_intrvlc.pdf to set_intrvlc.svg
+INFO    : converting stat_bell1.tex to stat_bell1.pdf
+INFO    : cropping stat_bell1.pdf to cropped-stat_bell1.pdf
+INFO    : renaming cropped-stat_bell1.pdf to stat_bell1.pdf
+INFO    : converting stat_bell1.pdf to stat_bell1.svg
+INFO    : converting set_ven_comp-AUB.tex to set_ven_comp-AUB.pdf
+INFO    : cropping set_ven_comp-AUB.pdf to cropped-set_ven_comp-AUB.pdf
+INFO    : renaming cropped-set_ven_comp-AUB.pdf to set_ven_comp-AUB.pdf
+INFO    : converting set_ven_comp-AUB.pdf to set_ven_comp-AUB.svg
+INFO    : converting set_numb-family.tex to set_numb-family.pdf
+INFO    : cropping set_numb-family.pdf to cropped-set_numb-family.pdf
+INFO    : renaming cropped-set_numb-family.pdf to set_numb-family.pdf
+INFO    : converting set_numb-family.pdf to set_numb-family.svg
+INFO    : converting set_ven_A-comp.tex to set_ven_A-comp.pdf
+INFO    : cropping set_ven_A-comp.pdf to cropped-set_ven_A-comp.pdf
+INFO    : renaming cropped-set_ven_A-comp.pdf to set_ven_A-comp.pdf
+INFO    : converting set_ven_A-comp.pdf to set_ven_A-comp.svg
+INFO    : converting stat_bell3.tex to stat_bell3.pdf
+INFO    : cropping stat_bell3.pdf to cropped-stat_bell3.pdf
+INFO    : renaming cropped-stat_bell3.pdf to stat_bell3.pdf
+INFO    : converting stat_bell3.pdf to stat_bell3.svg
+INFO    : converting set_intrvla.tex to set_intrvla.pdf
+INFO    : cropping set_intrvla.pdf to cropped-set_intrvla.pdf
+INFO    : renaming cropped-set_intrvla.pdf to set_intrvla.pdf
+INFO    : converting set_intrvla.pdf to set_intrvla.svg
+INFO    : converting stat_bell2.tex to stat_bell2.pdf
+INFO    : cropping stat_bell2.pdf to cropped-stat_bell2.pdf
+INFO    : renaming cropped-stat_bell2.pdf to stat_bell2.pdf
+INFO    : converting stat_bell2.pdf to stat_bell2.svg
+INFO    : converting set_ven_A-B.tex to set_ven_A-B.pdf
+INFO    : cropping set_ven_A-B.pdf to cropped-set_ven_A-B.pdf
+INFO    : renaming cropped-set_ven_A-B.pdf to set_ven_A-B.pdf
+INFO    : converting set_ven_A-B.pdf to set_ven_A-B.svg
+INFO    : converting set_ven_comp-AIB.tex to set_ven_comp-AIB.pdf
+INFO    : cropping set_ven_comp-AIB.pdf to cropped-set_ven_comp-AIB.pdf
+INFO    : renaming cropped-set_ven_comp-AIB.pdf to set_ven_comp-AIB.pdf
+INFO    : converting set_ven_comp-AIB.pdf to set_ven_comp-AIB.svg
+INFO    : converting set_intrvld.tex to set_intrvld.pdf
+INFO    : cropping set_intrvld.pdf to cropped-set_intrvld.pdf
+INFO    : renaming cropped-set_intrvld.pdf to set_intrvld.pdf
+INFO    : converting set_intrvld.pdf to set_intrvld.svg
+INFO    : converting count2.tex to count2.pdf
+INFO    : cropping count2.pdf to cropped-count2.pdf
+INFO    : renaming cropped-count2.pdf to count2.pdf
+INFO    : converting count2.pdf to count2.svg
+INFO    : converting set_ven_A.tex to set_ven_A.pdf
+INFO    : cropping set_ven_A.pdf to cropped-set_ven_A.pdf
+INFO    : renaming cropped-set_ven_A.pdf to set_ven_A.pdf
+INFO    : converting set_ven_A.pdf to set_ven_A.svg
+INFO    : converting set_ven_AUB.tex to set_ven_AUB.pdf
+INFO    : cropping set_ven_AUB.pdf to cropped-set_ven_AUB.pdf
+INFO    : renaming cropped-set_ven_AUB.pdf to set_ven_AUB.pdf
+INFO    : converting set_ven_AUB.pdf to set_ven_AUB.svg
+INFO    : Removing temporary directory /tmp/ptx-2qx_d81o
+INFO    : Finished generating assets.
+
+INFO    : Preparing to build into /home/sk/Desktop/math110/output/web.
+INFO    : discovering source file's directory name: /home/sk/Desktop/math110/source
+INFO    : verifying and expanding input directory: /home/sk/Desktop/math110/source/../generated-assets
+INFO    : input directory expanded to absolute path: /home/sk/Desktop/math110/generated-assets
+INFO    : verifying and expanding input directory: /home/sk/Desktop/math110/source/../assets
+INFO    : input directory expanded to absolute path: /home/sk/Desktop/math110/assets
+INFO    : XSL conversion of /home/sk/Desktop/math110/source/main.ptx by /home/sk/.ptx/2.20.0/core/xsl/utilities/report-publisher-variables.xsl
+INFO    : successful application of /home/sk/.ptx/2.20.0/core/xsl/utilities/report-publisher-variables.xsl
+INFO    : Downloading rs services file from https://runestone.academy/cdn/runestone/latest/webpack_static_imports.xml.
+INFO    : Runestone Services via online CDN query: version 7.11.7
+INFO    : Downloading Runestone Services, version 7.11.7
+INFO    : Extracting Runestone Services from archive file
+INFO    : Building custom css theme: theme-default-modern
+INFO    : converting /home/sk/Desktop/math110/source/main.ptx to HTML in /tmp/ptx-ka1nngeb
+INFO    : XSL conversion of /home/sk/Desktop/math110/source/main.ptx by /home/sk/.ptx/2.20.0/core/xsl/pretext-html.xsl
+INFO    : messages from the log for XSL processing:
+INFO    : * PTX:INFO:   checking ONLY the last TWO YEARS of element deprecations.
+Rerun with the string parameter "author.deprecations.all" set to "yes" to check your source against all deprecations.
+INFO    : successful application of /home/sk/.ptx/2.20.0/core/xsl/pretext-html.xsl
+INFO    : Removing temporary directory /tmp/ptx-ka1nngeb
+INFO    : Removing temporary directory /tmp/ptx-6lmupmkh
+INFO    : 
+Success! Run `pretext view web` to see the results.
+
+INFO    : 
