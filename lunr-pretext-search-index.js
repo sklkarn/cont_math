@@ -973,11 +973,65 @@ var ptx_lunr_docs = [
   "body": "  Draw the Venn diagram for the following descriptions:    .     .     .     .     .      "
 },
 {
+  "id": "sec-count_figures",
+  "level": "1",
+  "url": "sec-count_figures.html",
+  "type": "Section",
+  "number": "3.1",
+  "title": "Counting Figures",
+  "body": " Counting Figures  Can you find out how many triangles are there in the figure below?       Triangle 1     Triangle 2     Triangle 3           Triangle 4     Triangle 5     Triangle 6           Square 1     Square 2     Square 3           Square 4     Square 5     Square 6      Can you find out how many squares are there in the figure below?       Square 7     Square 8     Square 9      "
+},
+{
+  "id": "sec-count_figures-3",
+  "level": "2",
+  "url": "sec-count_figures.html#sec-count_figures-3",
+  "type": "Figure",
+  "number": "3.1.1",
+  "title": "",
+  "body": "     Triangle 1     Triangle 2     Triangle 3     "
+},
+{
+  "id": "sec-count_figures-4",
+  "level": "2",
+  "url": "sec-count_figures.html#sec-count_figures-4",
+  "type": "Figure",
+  "number": "3.1.2",
+  "title": "",
+  "body": "     Triangle 4     Triangle 5     Triangle 6     "
+},
+{
+  "id": "sec-count_figures-5",
+  "level": "2",
+  "url": "sec-count_figures.html#sec-count_figures-5",
+  "type": "Figure",
+  "number": "3.1.3",
+  "title": "",
+  "body": "     Square 1     Square 2     Square 3     "
+},
+{
+  "id": "sec-count_figures-6",
+  "level": "2",
+  "url": "sec-count_figures.html#sec-count_figures-6",
+  "type": "Figure",
+  "number": "3.1.4",
+  "title": "",
+  "body": "     Square 4     Square 5     Square 6     "
+},
+{
+  "id": "sec-count_figures-8",
+  "level": "2",
+  "url": "sec-count_figures.html#sec-count_figures-8",
+  "type": "Figure",
+  "number": "3.1.5",
+  "title": "",
+  "body": "     Square 7     Square 8     Square 9     "
+},
+{
   "id": "sec-count_add",
   "level": "1",
   "url": "sec-count_add.html",
   "type": "Section",
-  "number": "3.1",
+  "number": "3.2",
   "title": "The Addition Principle",
   "body": " The Addition Principle  The Addition Rule of counting is used to calculate the total number of possible outcomes when there are distinct multiple events or choices, and the events are not overlapping (mutually exclusive). Mutually exclusive events are events that cannot occur simultaneously . For example: If you toss coin you either get Head or Tail . There is no way you get head and tail together. Hence, tossing a coin is mutually exclusive event. when rolling a standard six-sided die, getting a 1 OR getting a 2 are mutually exclusive events (they cannot be taken together). If you draw a card from a standard card deck, you may get Ace of Heart . Hence, this is a non-mutually exclusive event or we can call it is a simultaneous event that two things can happen together.  The addition rule can employ to determine the total number of ways of something can happen if we have to make one choice OR another choice OR another choice, and so on.  The addition rule can be expressed as: Total Outcomes = Number of Outcomes in Event A + Number of Outcomes in Event B + + Number of Outcomes in Event N. In this formula, Event A, Event B, and so on, represent the different mutually exclusive events under consideration.  The Addition Rule of Counting can also be extended to more complex situations where events are not mutually exclusive. This principle allows us to calculate the total number of outcomes when events may overlap. The Inclusion-Exclusion Principle can be used to find possible outcomes.  Total Outcomes = Number of Outcomes in Event A + Number of Outcomes in Event B + - Number of Outcomes in (Event A Event B) -   In this formula, the subtraction of overlapping outcomes (Event A Event B) corrects for the double counting of outcomes that belong to both events. This principle is particularly useful in situations where events can occur together, such as when calculating the probability of two events happening simultaneously.    In a class there are 15 boys and 12 girls. The teacher wants to select either a boy or a girl to represent the class for a function. In how many ways can the teacher make the selection?    Select 1 boy OR 1 girl. Selecting a boy and a girl is not compulsory. Any one of them do the task complete. Hence, use principle of addition. ways.    "
 },
@@ -1004,7 +1058,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-count_add.html#sec-count_add-8",
   "type": "Example",
-  "number": "3.1.1",
+  "number": "3.2.1",
   "title": "",
   "body": "  In a class there are 15 boys and 12 girls. The teacher wants to select either a boy or a girl to represent the class for a function. In how many ways can the teacher make the selection?    Select 1 boy OR 1 girl. Selecting a boy and a girl is not compulsory. Any one of them do the task complete. Hence, use principle of addition. ways.   "
 },
@@ -1013,7 +1067,7 @@ var ptx_lunr_docs = [
   "level": "1",
   "url": "sec_add-exampleA.html",
   "type": "Section",
-  "number": "3.2",
+  "number": "3.3",
   "title": "Example A",
   "body": " Example A    Jessica has a jar of cookies. It has 3 chocolate and 3 peanut cookies in it. Jessica only wants to eat one cookie. How many possible options does Jessica have?    Since Jessica only wants one cookie, she has to choose only one cookie from 3 chocolate or 3 peanut cookies. The choices are mutually exclusives, so by applying the rule of sum, we have possible options.      In a standard deck of playing cards, you have four suits (hearts, diamonds, clubs, spades), and each suit has 13 ranks (Ace through King). How many ways can you draw a card that is either a Heart or a King?    Using the Addition Rule:  Total Ways = Number of Ways to Draw a Heart + Number of Ways to Draw a King.     Total Ways = 13 (hearts) + 4 (Kings) - 1 King of hearts.  Total Ways = 16 ways.  There are 16 ways to draw a card that is either a heart or a King from a standard deck.      You and your friends are planning a movie night, and you have the following movie genre choices:  Choice X: Action movies (4 options).  Choice Y: Comedy movies (3 options).  Choice Z: Science fiction movies (2 options).  How many different combinations of movie genres can you choose for your movie night?    Total Combinations = Number of Action Movies + Number of Comedy Movies + Number of Science Fiction Movies.  Total Combinations = 4 + 3 + 2.  Total Combinations = 9 different combinations.  There are 9 different combinations of movie genres you can choose for your movie night.      Imagine you are at a restaurant with a diverse menu. You have the following choices for each course:  Choice A: Appetizer (3 options).  Choice B: Main Course (5 options).  Choice C: Dessert (2 options).  You want to create a one-course meal by selecting either one from each category (appetizer, main course, dessert). How many different meal combinations can you create?    Total Meal Combinations = Number of Appetizer Options + Number of Main Course Options + Number of Dessert Options.  Total Meal Combinations = 3 (appetizers) + 5 (main courses) + 2 (desserts).  Total Meal Combinations = 10 different meal combinations.  So, there are 10 different meal combinations you can create by applying the Addition Rule.      Suppose you are planning a vacation with multiple destinations, and you have the following choices for your itinerary:  Choice X: Visit a beach town (2 options).  Choice Y: Explore a historic city (3 options).  Choice Z: Go on a nature hike (4 options).  You want to plan a vacation itinerary that includes visiting one destination from each category (beach town, historic city, nature hike). How many different vacation itineraries can you create?    Total Itinerary Options = Number of Beach Town Options + Number of Historic City Options + Number of Nature Hike Options.  Total Itinerary Options = 2 (beach towns) + 3 (historic cities) + 4 (nature hikes).  Total Itinerary Options = 9 different vacation itineraries.  There are 9 different vacation itineraries you can plan using the Addition Rule.      Suppose you are designing a logo for a new company, and you have the following color choices:  Choice P: Primary colors (3 options).  Choice S: Secondary colors (3 options).  Choice M: Metallic colors (2 options).  You want to select a color scheme by choosing one color from each category (primary, secondary, metallic). How many different color schemes can you create?    Total Color Schemes = Number of Primary Color Options + Number of Secondary Color Options + Number of Metallic Color Options.  Total Color Schemes = 3 (primary colors) + 3 (secondary colors) + 2 (metallic colors).  Total Color Schemes = 8 different color schemes.  There are 8 different color schemes you can create for the company logo using the Addition Rule.    "
 },
@@ -1022,7 +1076,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec_add-exampleA.html#sec_add-exampleA-2",
   "type": "Example",
-  "number": "3.2.1",
+  "number": "3.3.1",
   "title": "",
   "body": "  Jessica has a jar of cookies. It has 3 chocolate and 3 peanut cookies in it. Jessica only wants to eat one cookie. How many possible options does Jessica have?    Since Jessica only wants one cookie, she has to choose only one cookie from 3 chocolate or 3 peanut cookies. The choices are mutually exclusives, so by applying the rule of sum, we have possible options.   "
 },
@@ -1031,7 +1085,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec_add-exampleA.html#sec_add-exampleA-3",
   "type": "Example",
-  "number": "3.2.2",
+  "number": "3.3.2",
   "title": "",
   "body": "  In a standard deck of playing cards, you have four suits (hearts, diamonds, clubs, spades), and each suit has 13 ranks (Ace through King). How many ways can you draw a card that is either a Heart or a King?    Using the Addition Rule:  Total Ways = Number of Ways to Draw a Heart + Number of Ways to Draw a King.     Total Ways = 13 (hearts) + 4 (Kings) - 1 King of hearts.  Total Ways = 16 ways.  There are 16 ways to draw a card that is either a heart or a King from a standard deck.   "
 },
@@ -1040,7 +1094,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec_add-exampleA.html#sec_add-exampleA-4",
   "type": "Example",
-  "number": "3.2.4",
+  "number": "3.3.4",
   "title": "",
   "body": "  You and your friends are planning a movie night, and you have the following movie genre choices:  Choice X: Action movies (4 options).  Choice Y: Comedy movies (3 options).  Choice Z: Science fiction movies (2 options).  How many different combinations of movie genres can you choose for your movie night?    Total Combinations = Number of Action Movies + Number of Comedy Movies + Number of Science Fiction Movies.  Total Combinations = 4 + 3 + 2.  Total Combinations = 9 different combinations.  There are 9 different combinations of movie genres you can choose for your movie night.   "
 },
@@ -1049,7 +1103,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec_add-exampleA.html#sec_add-exampleA-5",
   "type": "Example",
-  "number": "3.2.5",
+  "number": "3.3.5",
   "title": "",
   "body": "  Imagine you are at a restaurant with a diverse menu. You have the following choices for each course:  Choice A: Appetizer (3 options).  Choice B: Main Course (5 options).  Choice C: Dessert (2 options).  You want to create a one-course meal by selecting either one from each category (appetizer, main course, dessert). How many different meal combinations can you create?    Total Meal Combinations = Number of Appetizer Options + Number of Main Course Options + Number of Dessert Options.  Total Meal Combinations = 3 (appetizers) + 5 (main courses) + 2 (desserts).  Total Meal Combinations = 10 different meal combinations.  So, there are 10 different meal combinations you can create by applying the Addition Rule.   "
 },
@@ -1058,7 +1112,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec_add-exampleA.html#sec_add-exampleA-6",
   "type": "Example",
-  "number": "3.2.6",
+  "number": "3.3.6",
   "title": "",
   "body": "  Suppose you are planning a vacation with multiple destinations, and you have the following choices for your itinerary:  Choice X: Visit a beach town (2 options).  Choice Y: Explore a historic city (3 options).  Choice Z: Go on a nature hike (4 options).  You want to plan a vacation itinerary that includes visiting one destination from each category (beach town, historic city, nature hike). How many different vacation itineraries can you create?    Total Itinerary Options = Number of Beach Town Options + Number of Historic City Options + Number of Nature Hike Options.  Total Itinerary Options = 2 (beach towns) + 3 (historic cities) + 4 (nature hikes).  Total Itinerary Options = 9 different vacation itineraries.  There are 9 different vacation itineraries you can plan using the Addition Rule.   "
 },
@@ -1067,7 +1121,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec_add-exampleA.html#sec_add-exampleA-7",
   "type": "Example",
-  "number": "3.2.7",
+  "number": "3.3.7",
   "title": "",
   "body": "  Suppose you are designing a logo for a new company, and you have the following color choices:  Choice P: Primary colors (3 options).  Choice S: Secondary colors (3 options).  Choice M: Metallic colors (2 options).  You want to select a color scheme by choosing one color from each category (primary, secondary, metallic). How many different color schemes can you create?    Total Color Schemes = Number of Primary Color Options + Number of Secondary Color Options + Number of Metallic Color Options.  Total Color Schemes = 3 (primary colors) + 3 (secondary colors) + 2 (metallic colors).  Total Color Schemes = 8 different color schemes.  There are 8 different color schemes you can create for the company logo using the Addition Rule.   "
 },
@@ -1076,7 +1130,7 @@ var ptx_lunr_docs = [
   "level": "1",
   "url": "sec-count_prod.html",
   "type": "Section",
-  "number": "3.3",
+  "number": "3.4",
   "title": "The Multiplication Principle",
   "body": " The Multiplication Principle  The Multiplication Rule states that \"if an event can occur in different ways, and another event can occur in different ways, then the total number of occurrences (possible outcomes) of the events is . The answer of the following problem can be obtained by using multiplication rule . Suppose you have 3 pairs of shoes and 4 pairs of socks, then how many ways you can wear them.  The fundamental principle of counting only works when the choice that is to be made are independent of each other. If one possibility depends on another, then a simple multiplication does not work.  A boy has 4 shirts, 2 pairs of paints, and 3 hats. Find the total number of possible outfits he could have.  A tree diagram is a useful tool for visualizing systematic counting.      Difference in addition and multiplication rule : The Addition Rule is used when you want to calculate the total number of outcomes when events are mutually exclusive, and you want to consider the possibilities for each event separately and then add them together. The Multiplication Rule, on the other hand, is used when you have multiple events or choices that are independent (the outcome of one event does not affect the outcome of the others, i.e., not mutually exclusive or simultaneous), and you want to calculate the combined possibilities by multiplying them.    In a class there are 15 boys and 12 girls. The teacher wants to select 1 boy and 1 girl to represent the class for a function. In how many ways can the teacher make the selection?    Select 1 boy AND 1 girl. Selecting a boy and a girl is compulsory. Hence, use principle of multiplication. ways.    "
 },
@@ -1103,7 +1157,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-count_prod.html#sec-count_prod-8",
   "type": "Example",
-  "number": "3.3.1",
+  "number": "3.4.1",
   "title": "",
   "body": "  In a class there are 15 boys and 12 girls. The teacher wants to select 1 boy and 1 girl to represent the class for a function. In how many ways can the teacher make the selection?    Select 1 boy AND 1 girl. Selecting a boy and a girl is compulsory. Hence, use principle of multiplication. ways.   "
 },
@@ -1112,7 +1166,7 @@ var ptx_lunr_docs = [
   "level": "1",
   "url": "sec_prod-exampleB.html",
   "type": "Section",
-  "number": "3.4",
+  "number": "3.5",
   "title": "Example B",
   "body": " Example B    There are 4 routs between Newyork to Washington. In how many different ways can a man go from Newyork to Washington and return, if for returning   Any of the routes is taken.    The same route is taken.    The same route is not taken.             4 ways to go and 4 ways to return.       4 ways to go and 1 ways to return.       4 ways to go and 3 ways to return.         Imagine you are getting dressed up for the day, and you have the following choices:  Choice A: Selecting a shirt (5 options).  Choice B: Choosing pants (3 options).  Choice C: Picking shoes (2 options).  How many different outfits can you create by making one choice for each category (shirt, pants, shoes)?    Total Outfits = Number of Shirt Options + Number of Pants Options + Number of Shoes Options.  Total Outfits =   Total Outfits = 30 different outfits.  You can create 30 different outfits by applying the product rule.      There are 6 multiple choice questions in an examination. Find the total number of ways of answering these questions, if the first 3 questions have 5 choices each and the next 3 questions have 4 choices each.    Make the 6 boxes and place their corresponding number of ways.       Four flags of different colors are given. How many different signals can be generated, if a signal requires the use two flags, one below another.    Make the 2 boxes and place their corresponding number of ways. Remember, the signal has to be generated with different colors.         Find the number of 4 letter words, with or without meaning, which can be formed out of the letters of the word \"NOSE,\" when   The repetition of letters is not allowed.    The repetition of letters is allowed.       Make the 4 boxes and place their corresponding number of ways.                  In a local election, there are three candidates running for mayor (Candidate A, Candidate B, Candidate C) and two candidates running for city council (Candidate X, Candidate Y).  How many different voting options are there if a voter must select one candidate for mayor and one candidate for city council?    Total Voting Options = Number of Mayor Candidates Number of City Council Candidates.  Total Voting Options = 3 (mayor candidates) 2 (city council candidates).  Total Voting Options = 6 different voting options.  There are 6 different voting options in this local election using the product Rule.      Imagine you are at a restaurant with a diverse menu. You have the following choices for each course:  Choice A: Appetizer (3 options).  Choice B: Main Course (5 options).  Choice C: Dessert (2 options).  You want to create a three-course meal by selecting one option from each category (appetizer, main course, dessert). How many different meal combinations can you create?    Total Meal Combinations = Number of Appetizer Options Number of Main Course Options Number of Dessert Options.  Total Meal Combinations = 3 (appetizers) 5 (main courses) 2 (desserts).  Total Meal Combinations = 30 different meal combinations.  So, there are 30 different meal combinations you can create by applying the Product Rule.      Imagine you are at a restaurant with a diverse menu. You have the following choices for each course:  Choice A: Appetizer (3 options).  Choice B: Main Course (5 options).  Choice C: Dessert (2 options).  You want to create a two-course meal by selecting one option from each category (appetizer, main course, dessert). How many different meal combinations can you create?    Total Meal Combinations = (Number of Appetizer Options Number of Main Course Options) + (Number of Appetizer Options Number of Dessert Options) + (Number of Dessert Options Number of Main Course Options).  Total Meal Combinations = (3*5)+(3*2)+(2*5) = 31.  Total Meal Combinations = 31 different meal combinations.      Suppose you are planning a vacation with multiple destinations, and you have the following choices for your itinerary:  Choice X: Visit a beach town (2 options).  Choice Y: Explore a historic city (3 options).  Choice Z: Go on a nature hike (4 options).  You want to plan a vacation itinerary that includes visiting one destination from each category (beach town, historic city, nature hike). How many different vacation itineraries can you create?    Total Itinerary Options = Number of Beach Town Options Number of Historic City Options Number of Nature Hike Options.  Total Itinerary Options = 2 (beach towns) 3 (historic cities) 4 (nature hikes).  Total Itinerary Options = 24 different vacation itineraries.  There are 24 different vacation itineraries you can plan using the Addition Rule.      How many words, with or without meaning of three distinct letters of the english alphabet are there.    Make the 3 boxes and place their corresponding number of ways.       Let's say you are selecting a three course dinner meal at your cafeteria. There are four different salads, three different entrees, and two different desserts to choose from. Assume you want to eat a salad, an entrée and a desert, how many different meals are possible?    The total number of meals is 24.      Harry went to a food restaurant, and he wants to order a combo deal that includes a pizza, drink, and dessert. The following choices are available: Pizza: Chicken Fajita, and Vegetable. Drink: Pepsi and 7-Up. Dessert: Ice-cream and Pie.    As the tree diagram shows, we can work out the possible arrangements for a combo deal.  Deal 1: Chicken fajita, Pepsi, and Ice-cream.  Deal 2: Chicken fajita, Pepsi, and Pie.  Deal 3: Chicken fajita, 7-UP, and Ice-cream.  Deal 4: Chicken fajita, 7-UP, and Pie.  Deal 5: Vegetable Pizza, Pepsi, and Ice-cream.  Deal 6: Vegetable Pizza, Pepsi, and Pie.  Deal 7: Vegetable Pizza, 7-UP and Ice-cream.  Deal 8: Vegetable Pizza, 7-UP and Pie.  Now solving it by counting principle, we have 2 options for pizza, 2 for drinks and 2 for desserts so, the total number of possible combo deals = .      Steve has to dress for a presentation. He has different shirts, different pants, and different shoes available in his closet. Wearing the Tie is optional. Calculate the total number of possible outfits.    There are three types of shirts, two types of pants and three types of shoes. While the tie is optional, the tie has two options, either “Yes” or “No.”  Total number of possible outfits = .      How many numbers are there between 100 and 1000 in which all the digits are distinct?    For the distinct digits 9 8 7 is a maximum number and 1 0 2 is minimum a number. Hence, in the boxes of 3 digit number. comes at the hundreds place (zero does not take this position as the number becomes less than 100), comes at the tens place (as total 10 numbers from 0, 1, 2, --- 9 with number 1 less due to hundreds place digit), and at the units place.       How many 9-digit numbers of different digits can be formed?    Out of 10 digits from 0, 1, 2 ---9, we can place any 9 digit at place, because 0 at the place makes the number 8-digit only. Hence,       How many numbers are there between and can be formed from the digits when the repetition of digits is not allowed?    The place only takes number 2, the places takes any numbers with no repetition.       How many 3-digit odd numbers can be formed by using the digits when   The repetition of digit is not allowed.    The repetition of digit is allowed           The unit place only takes 1, 3, and 5, the tens place takes any of the 5 digits.              How many odd numbers less than 1000 can be formed using the digits 0, 2, 5, 7. When the repetition of digits is allowed?       In one-digit number we have only two choices . In two-digit number we can place at units place and any other digits except at tens place.  In three digit numbers we can place only 5 and 7 at units place, any of the 4 digits can be placed at tens place, and any 3 digits except be placed at hundreds place.  Hence, the total odd numbers formed =       How many numbers are there between 100 and 1000 such that 7 is in the units place?    The numbers formed here are all three digits between 107 to 997. So we place 7 at unit place (only one choice), any other numbers can be placed at the tens place (10 choices from 0,1,2,3,---9), and the hundreds place take any numbers except (9 choices) because repetition allowed.       How many numbers are there between 100 and 1000 such that at least one of their digits is 7?    Total 3-digit numbers between 100 to 1000 is   Total 3-digit numbers that do not contain any 7 is   Therefore total 3-digt numbers that contain at least one 7 is       How many numbers are there between 100 and 1000 such that they have exactly one of their digits as 7?    The numbers formed here are all three digits. In case one, place 7 at units place (only 1 choice), tens place takes any numbers except (9 choices), and hundreds place takes any other numbers except (8 choices).  In case two, place 7 at tens place (only 1 choice), units place takes any numbers except (9 choices), and hundreds place takes any other numbers except (8 choices).  In case three, place 7 at hundreds place (only 1 choice), units place takes any numbers except (9 choices), and tens place takes any numbers except (9 choices).     Hence the total numbers formed =     "
 },
@@ -1121,7 +1175,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec_prod-exampleB.html#sec_prod-exampleB-2",
   "type": "Example",
-  "number": "3.4.1",
+  "number": "3.5.1",
   "title": "",
   "body": "  There are 4 routs between Newyork to Washington. In how many different ways can a man go from Newyork to Washington and return, if for returning   Any of the routes is taken.    The same route is taken.    The same route is not taken.             4 ways to go and 4 ways to return.       4 ways to go and 1 ways to return.       4 ways to go and 3 ways to return.      "
 },
@@ -1130,7 +1184,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec_prod-exampleB.html#sec_prod-exampleB-3",
   "type": "Example",
-  "number": "3.4.2",
+  "number": "3.5.2",
   "title": "",
   "body": "  Imagine you are getting dressed up for the day, and you have the following choices:  Choice A: Selecting a shirt (5 options).  Choice B: Choosing pants (3 options).  Choice C: Picking shoes (2 options).  How many different outfits can you create by making one choice for each category (shirt, pants, shoes)?    Total Outfits = Number of Shirt Options + Number of Pants Options + Number of Shoes Options.  Total Outfits =   Total Outfits = 30 different outfits.  You can create 30 different outfits by applying the product rule.   "
 },
@@ -1139,7 +1193,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec_prod-exampleB.html#sec_prod-exampleB-4",
   "type": "Example",
-  "number": "3.4.3",
+  "number": "3.5.3",
   "title": "",
   "body": "  There are 6 multiple choice questions in an examination. Find the total number of ways of answering these questions, if the first 3 questions have 5 choices each and the next 3 questions have 4 choices each.    Make the 6 boxes and place their corresponding number of ways.    "
 },
@@ -1148,7 +1202,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec_prod-exampleB.html#sec_prod-exampleB-5",
   "type": "Example",
-  "number": "3.4.4",
+  "number": "3.5.4",
   "title": "",
   "body": "  Four flags of different colors are given. How many different signals can be generated, if a signal requires the use two flags, one below another.    Make the 2 boxes and place their corresponding number of ways. Remember, the signal has to be generated with different colors.      "
 },
@@ -1157,7 +1211,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec_prod-exampleB.html#sec_prod-exampleB-6",
   "type": "Example",
-  "number": "3.4.5",
+  "number": "3.5.5",
   "title": "",
   "body": "  Find the number of 4 letter words, with or without meaning, which can be formed out of the letters of the word \"NOSE,\" when   The repetition of letters is not allowed.    The repetition of letters is allowed.       Make the 4 boxes and place their corresponding number of ways.               "
 },
@@ -1166,7 +1220,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec_prod-exampleB.html#sec_prod-exampleB-7",
   "type": "Example",
-  "number": "3.4.6",
+  "number": "3.5.6",
   "title": "",
   "body": "  In a local election, there are three candidates running for mayor (Candidate A, Candidate B, Candidate C) and two candidates running for city council (Candidate X, Candidate Y).  How many different voting options are there if a voter must select one candidate for mayor and one candidate for city council?    Total Voting Options = Number of Mayor Candidates Number of City Council Candidates.  Total Voting Options = 3 (mayor candidates) 2 (city council candidates).  Total Voting Options = 6 different voting options.  There are 6 different voting options in this local election using the product Rule.   "
 },
@@ -1175,7 +1229,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec_prod-exampleB.html#sec_prod-exampleB-8",
   "type": "Example",
-  "number": "3.4.7",
+  "number": "3.5.7",
   "title": "",
   "body": "  Imagine you are at a restaurant with a diverse menu. You have the following choices for each course:  Choice A: Appetizer (3 options).  Choice B: Main Course (5 options).  Choice C: Dessert (2 options).  You want to create a three-course meal by selecting one option from each category (appetizer, main course, dessert). How many different meal combinations can you create?    Total Meal Combinations = Number of Appetizer Options Number of Main Course Options Number of Dessert Options.  Total Meal Combinations = 3 (appetizers) 5 (main courses) 2 (desserts).  Total Meal Combinations = 30 different meal combinations.  So, there are 30 different meal combinations you can create by applying the Product Rule.   "
 },
@@ -1184,7 +1238,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec_prod-exampleB.html#sec_prod-exampleB-9",
   "type": "Example",
-  "number": "3.4.8",
+  "number": "3.5.8",
   "title": "",
   "body": "  Imagine you are at a restaurant with a diverse menu. You have the following choices for each course:  Choice A: Appetizer (3 options).  Choice B: Main Course (5 options).  Choice C: Dessert (2 options).  You want to create a two-course meal by selecting one option from each category (appetizer, main course, dessert). How many different meal combinations can you create?    Total Meal Combinations = (Number of Appetizer Options Number of Main Course Options) + (Number of Appetizer Options Number of Dessert Options) + (Number of Dessert Options Number of Main Course Options).  Total Meal Combinations = (3*5)+(3*2)+(2*5) = 31.  Total Meal Combinations = 31 different meal combinations.   "
 },
@@ -1193,7 +1247,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec_prod-exampleB.html#sec_prod-exampleB-10",
   "type": "Example",
-  "number": "3.4.9",
+  "number": "3.5.9",
   "title": "",
   "body": "  Suppose you are planning a vacation with multiple destinations, and you have the following choices for your itinerary:  Choice X: Visit a beach town (2 options).  Choice Y: Explore a historic city (3 options).  Choice Z: Go on a nature hike (4 options).  You want to plan a vacation itinerary that includes visiting one destination from each category (beach town, historic city, nature hike). How many different vacation itineraries can you create?    Total Itinerary Options = Number of Beach Town Options Number of Historic City Options Number of Nature Hike Options.  Total Itinerary Options = 2 (beach towns) 3 (historic cities) 4 (nature hikes).  Total Itinerary Options = 24 different vacation itineraries.  There are 24 different vacation itineraries you can plan using the Addition Rule.   "
 },
@@ -1202,7 +1256,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec_prod-exampleB.html#sec_prod-exampleB-11",
   "type": "Example",
-  "number": "3.4.10",
+  "number": "3.5.10",
   "title": "",
   "body": "  How many words, with or without meaning of three distinct letters of the english alphabet are there.    Make the 3 boxes and place their corresponding number of ways.    "
 },
@@ -1211,7 +1265,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec_prod-exampleB.html#sec_prod-exampleB-12",
   "type": "Example",
-  "number": "3.4.11",
+  "number": "3.5.11",
   "title": "",
   "body": "  Let's say you are selecting a three course dinner meal at your cafeteria. There are four different salads, three different entrees, and two different desserts to choose from. Assume you want to eat a salad, an entrée and a desert, how many different meals are possible?    The total number of meals is 24.   "
 },
@@ -1220,7 +1274,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec_prod-exampleB.html#sec_prod-exampleB-13",
   "type": "Example",
-  "number": "3.4.12",
+  "number": "3.5.12",
   "title": "",
   "body": "  Harry went to a food restaurant, and he wants to order a combo deal that includes a pizza, drink, and dessert. The following choices are available: Pizza: Chicken Fajita, and Vegetable. Drink: Pepsi and 7-Up. Dessert: Ice-cream and Pie.    As the tree diagram shows, we can work out the possible arrangements for a combo deal.  Deal 1: Chicken fajita, Pepsi, and Ice-cream.  Deal 2: Chicken fajita, Pepsi, and Pie.  Deal 3: Chicken fajita, 7-UP, and Ice-cream.  Deal 4: Chicken fajita, 7-UP, and Pie.  Deal 5: Vegetable Pizza, Pepsi, and Ice-cream.  Deal 6: Vegetable Pizza, Pepsi, and Pie.  Deal 7: Vegetable Pizza, 7-UP and Ice-cream.  Deal 8: Vegetable Pizza, 7-UP and Pie.  Now solving it by counting principle, we have 2 options for pizza, 2 for drinks and 2 for desserts so, the total number of possible combo deals = .   "
 },
@@ -1229,7 +1283,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec_prod-exampleB.html#sec_prod-exampleB-14",
   "type": "Example",
-  "number": "3.4.13",
+  "number": "3.5.13",
   "title": "",
   "body": "  Steve has to dress for a presentation. He has different shirts, different pants, and different shoes available in his closet. Wearing the Tie is optional. Calculate the total number of possible outfits.    There are three types of shirts, two types of pants and three types of shoes. While the tie is optional, the tie has two options, either “Yes” or “No.”  Total number of possible outfits = .   "
 },
@@ -1238,7 +1292,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec_prod-exampleB.html#sec_prod-exampleB-15",
   "type": "Example",
-  "number": "3.4.14",
+  "number": "3.5.14",
   "title": "",
   "body": "  How many numbers are there between 100 and 1000 in which all the digits are distinct?    For the distinct digits 9 8 7 is a maximum number and 1 0 2 is minimum a number. Hence, in the boxes of 3 digit number. comes at the hundreds place (zero does not take this position as the number becomes less than 100), comes at the tens place (as total 10 numbers from 0, 1, 2, --- 9 with number 1 less due to hundreds place digit), and at the units place.    "
 },
@@ -1247,7 +1301,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec_prod-exampleB.html#sec_prod-exampleB-16",
   "type": "Example",
-  "number": "3.4.15",
+  "number": "3.5.15",
   "title": "",
   "body": "  How many 9-digit numbers of different digits can be formed?    Out of 10 digits from 0, 1, 2 ---9, we can place any 9 digit at place, because 0 at the place makes the number 8-digit only. Hence,    "
 },
@@ -1256,7 +1310,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec_prod-exampleB.html#sec_prod-exampleB-17",
   "type": "Example",
-  "number": "3.4.16",
+  "number": "3.5.16",
   "title": "",
   "body": "  How many numbers are there between and can be formed from the digits when the repetition of digits is not allowed?    The place only takes number 2, the places takes any numbers with no repetition.    "
 },
@@ -1265,7 +1319,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec_prod-exampleB.html#sec_prod-exampleB-18",
   "type": "Example",
-  "number": "3.4.17",
+  "number": "3.5.17",
   "title": "",
   "body": "  How many 3-digit odd numbers can be formed by using the digits when   The repetition of digit is not allowed.    The repetition of digit is allowed           The unit place only takes 1, 3, and 5, the tens place takes any of the 5 digits.           "
 },
@@ -1274,7 +1328,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec_prod-exampleB.html#sec_prod-exampleB-19",
   "type": "Example",
-  "number": "3.4.18",
+  "number": "3.5.18",
   "title": "",
   "body": "  How many odd numbers less than 1000 can be formed using the digits 0, 2, 5, 7. When the repetition of digits is allowed?       In one-digit number we have only two choices . In two-digit number we can place at units place and any other digits except at tens place.  In three digit numbers we can place only 5 and 7 at units place, any of the 4 digits can be placed at tens place, and any 3 digits except be placed at hundreds place.  Hence, the total odd numbers formed =    "
 },
@@ -1283,7 +1337,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec_prod-exampleB.html#sec_prod-exampleB-20",
   "type": "Example",
-  "number": "3.4.19",
+  "number": "3.5.19",
   "title": "",
   "body": "  How many numbers are there between 100 and 1000 such that 7 is in the units place?    The numbers formed here are all three digits between 107 to 997. So we place 7 at unit place (only one choice), any other numbers can be placed at the tens place (10 choices from 0,1,2,3,---9), and the hundreds place take any numbers except (9 choices) because repetition allowed.    "
 },
@@ -1292,7 +1346,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec_prod-exampleB.html#sec_prod-exampleB-21",
   "type": "Example",
-  "number": "3.4.20",
+  "number": "3.5.20",
   "title": "",
   "body": "  How many numbers are there between 100 and 1000 such that at least one of their digits is 7?    Total 3-digit numbers between 100 to 1000 is   Total 3-digit numbers that do not contain any 7 is   Therefore total 3-digt numbers that contain at least one 7 is    "
 },
@@ -1301,7 +1355,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec_prod-exampleB.html#sec_prod-exampleB-22",
   "type": "Example",
-  "number": "3.4.21",
+  "number": "3.5.21",
   "title": "",
   "body": "  How many numbers are there between 100 and 1000 such that they have exactly one of their digits as 7?    The numbers formed here are all three digits. In case one, place 7 at units place (only 1 choice), tens place takes any numbers except (9 choices), and hundreds place takes any other numbers except (8 choices).  In case two, place 7 at tens place (only 1 choice), units place takes any numbers except (9 choices), and hundreds place takes any other numbers except (8 choices).  In case three, place 7 at hundreds place (only 1 choice), units place takes any numbers except (9 choices), and tens place takes any numbers except (9 choices).     Hence the total numbers formed =    "
 },
@@ -1310,7 +1364,7 @@ var ptx_lunr_docs = [
   "level": "1",
   "url": "ex_third.html",
   "type": "Exercises",
-  "number": "3.5",
+  "number": "3.6",
   "title": "Exercise",
   "body": "  Exercise    How many numbers are there between 100 and 1000 such that every digit is either 2 or 9?      How many 3-digit numbers can be formed without using the digits and       In an auditorium, there are three entrances and two exit points. In how many ways can a person enter the hall and then come out?      In a room there are 5 vacant seats. How many ways three people can sits on them.      The flag of a newly formed forum is in the form of three blocks, each to be colored differently. If there are six different colors to choose from, how many such designs are possible?      How many 3 digit numbers can be formed from the digits assuming that   repetition of the digits is allowed.         repetition of the digits is not allowed.              How many 3 digit even numbers can be formed from the digits if the digits can be repeated?      How many 4-letter codes can be formed using the first 10 letters of the english alphabet, if no letter can be repeated?      How many 5-digit telephone numbers can be constructed using the digits 0 to 9, if each number starts with 6 7 and no digit appears more than once?      digits 6 and 7 are fixed at and place and no repetion is allowed hence, we can have 8 choices of digits to place at place, 7 choices of digits to place at place, and 6 choices of digits to place at place.       A coin is tossed 3 times and the outcomes are recorded. How many possible outcomes are there?    There are two outcomes for every toss of a coin, Head or Tail.     "
 },
@@ -1319,7 +1373,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_third.html#ex_third-2",
   "type": "Exercise",
-  "number": "3.5.1",
+  "number": "3.6.1",
   "title": "",
   "body": "  How many numbers are there between 100 and 1000 such that every digit is either 2 or 9?   "
 },
@@ -1328,7 +1382,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_third.html#ex_third-3",
   "type": "Exercise",
-  "number": "3.5.2",
+  "number": "3.6.2",
   "title": "",
   "body": "  How many 3-digit numbers can be formed without using the digits and    "
 },
@@ -1337,7 +1391,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_third.html#ex_third-4",
   "type": "Exercise",
-  "number": "3.5.3",
+  "number": "3.6.3",
   "title": "",
   "body": "  In an auditorium, there are three entrances and two exit points. In how many ways can a person enter the hall and then come out?   "
 },
@@ -1346,7 +1400,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_third.html#ex_third-5",
   "type": "Exercise",
-  "number": "3.5.4",
+  "number": "3.6.4",
   "title": "",
   "body": "  In a room there are 5 vacant seats. How many ways three people can sits on them.   "
 },
@@ -1355,7 +1409,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_third.html#ex_third-6",
   "type": "Exercise",
-  "number": "3.5.5",
+  "number": "3.6.5",
   "title": "",
   "body": "  The flag of a newly formed forum is in the form of three blocks, each to be colored differently. If there are six different colors to choose from, how many such designs are possible?   "
 },
@@ -1364,7 +1418,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_third.html#ex_third-7",
   "type": "Exercise",
-  "number": "3.5.6",
+  "number": "3.6.6",
   "title": "",
   "body": "  How many 3 digit numbers can be formed from the digits assuming that   repetition of the digits is allowed.         repetition of the digits is not allowed.           "
 },
@@ -1373,7 +1427,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_third.html#ex_third-8",
   "type": "Exercise",
-  "number": "3.5.7",
+  "number": "3.6.7",
   "title": "",
   "body": "  How many 3 digit even numbers can be formed from the digits if the digits can be repeated?   "
 },
@@ -1382,7 +1436,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_third.html#ex_third-9",
   "type": "Exercise",
-  "number": "3.5.8",
+  "number": "3.6.8",
   "title": "",
   "body": "  How many 4-letter codes can be formed using the first 10 letters of the english alphabet, if no letter can be repeated?   "
 },
@@ -1391,7 +1445,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_third.html#ex_third-10",
   "type": "Exercise",
-  "number": "3.5.9",
+  "number": "3.6.9",
   "title": "",
   "body": "  How many 5-digit telephone numbers can be constructed using the digits 0 to 9, if each number starts with 6 7 and no digit appears more than once?      digits 6 and 7 are fixed at and place and no repetion is allowed hence, we can have 8 choices of digits to place at place, 7 choices of digits to place at place, and 6 choices of digits to place at place.    "
 },
@@ -1400,7 +1454,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_third.html#ex_third-11",
   "type": "Exercise",
-  "number": "3.5.10",
+  "number": "3.6.10",
   "title": "",
   "body": "  A coin is tossed 3 times and the outcomes are recorded. How many possible outcomes are there?    There are two outcomes for every toss of a coin, Head or Tail.    "
 },
